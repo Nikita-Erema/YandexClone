@@ -1,0 +1,31 @@
+.categorys-box {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.image-weather-category {
+    width: 50px;
+}
+
+.weather-category {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.weather-degrees {
+    width: 80px;
+}
+
+.title-category {
+    font-family: sans-serif;
+    color: rgb(0, 132, 255);
+}
+
+.element-category {
+    font-family: sans-serif;
+    display: flex;
+    gap: 10px;
+}
