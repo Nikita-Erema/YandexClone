@@ -15,3 +15,6 @@ export function Weather({weather, weatherImg}: weatherInterface) {
         </Category>
     )
 }
+/**
+ * компонент Погода
+ */

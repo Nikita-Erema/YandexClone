@@ -8,3 +8,6 @@ export function MapOfGermany() {
         </Category>
     )
 }
+/**
+ * компонент Карта Германии
+ */

@@ -13,3 +13,9 @@ export function Category({title, children}: categorys) {
         </div>
     )
 }
+
+/**
+ * общий формат для всех категорий 
+ * @params title
+ * @params children
+ */

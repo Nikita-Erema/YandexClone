@@ -1,0 +1,17 @@
+.sections-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.news {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+
+.image-news-nav {
+    height: 20px;
+}

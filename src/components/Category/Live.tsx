@@ -10,3 +10,8 @@ export function LiveCategory() {
         </Category>
     )
 }
+/**
+ * категория Эфир
+ * Все переменные я перенес для удобства в файл CategoryVariables
+ * мне показалось так будет лучше
+ */

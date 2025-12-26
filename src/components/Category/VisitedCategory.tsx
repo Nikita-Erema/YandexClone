@@ -9,3 +9,6 @@ export function VisitedCategory() {
         </Category>
     )
 }
+/**
+ * компонент Посещаемое
+ */
